@@ -1,0 +1,22 @@
+
+id,question,A,B,C,D,answer
+1,Python 程式檔案的副檔名是什麼？,.exe,.py,.cpp,.html,B
+2,哪個函式可以在螢幕上輸出文字？,input(),print(),len(),type(),B
+3,Python 使用哪個符號進行變數指定？,=,==,!=,>=,A
+4,哪一種資料型態可以修改內容？,tuple,list,str,int,B
+5,哪一種資料型態建立後不能修改元素？,list,dict,tuple,set,C
+6,哪一種資料型態使用 Key 和 Value 儲存資料？,list,tuple,dict,str,C
+7,len() 函式的用途是什麼？,取得長度,轉換整數,輸出文字,建立變數,A
+8,input() 函式接收到的資料預設是什麼型態？,int,float,str,bool,C
+9,"int(""12"") 執行後會得到什麼？",12,12,12,錯誤,C
+10,Python 的 // 運算子代表什麼？,一般除法,整數除法,取餘數,乘方,B
+11,Python 的 % 運算子代表什麼？,加法,減法,取餘數,乘法,C
+12,Python 的 ** 運算子代表什麼？,乘方,除法,整數除法,取餘數,A
+13,哪一個迴圈常用來逐一讀取串列元素？,if,for,try,def,B
+14,range(5) 會產生哪些整數？,1 到 5,0 到 5,0 到 4,1 到 4,C
+15,Python 使用哪個關鍵字定義函式？,class,func,def,return,C
+16,函式使用哪個關鍵字回傳結果？,break,continue,return,import,C
+17,哪一組關鍵字用來處理例外？,if else,for while,try except,def return,C
+18,哪個關鍵字可以匯入模組？,include,import,using,require,B
+19,list 的 append() 方法會做什麼？,刪除第一個元素,在尾端新增元素,排序串列,清空串列,B
+20,哪個運算子用來比較兩個值是否相等？,=,!=,==,>=,C
