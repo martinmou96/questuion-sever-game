@@ -1,0 +1,17 @@
+import csv
+import random
+
+def load_questions():
+    questions = []
+
+    with open("questions.csv", "r", encoding="utf-8-sig") as file:
+        reader = csv.DictReader(file)
+
+        for row in reader:
+            questions.append(row)
+
+    return questions
+
+
+def get_random_questions(questions, count=5):
+    return random.sample(questions, count)
